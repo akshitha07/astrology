@@ -1,5 +1,5 @@
 
-export type ViewState = 'HOME' | 'BOOKING' | 'PAYMENT' | 'SUCCESS' | 'JOURNAL';
+export type ViewState = 'HOME' | 'BOOKING' | 'PAYMENT' | 'SUCCESS' | 'JOURNAL' | 'KUNDLI';
 
 export interface BookingDetails {
   id: string;

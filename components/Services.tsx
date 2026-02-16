@@ -1,13 +1,14 @@
 
 import React from 'react';
-import { Moon, Sparkles, Heart, Sun } from 'lucide-react';
+import { Moon, Sparkles, Heart, Sun, BookOpen } from 'lucide-react';
 import { SERVICES } from '../constants';
 
 const iconMap: Record<string, React.ReactNode> = {
   Moon: <Moon className="w-8 h-8" />,
   Sparkles: <Sparkles className="w-8 h-8" />,
   Heart: <Heart className="w-8 h-8" />,
-  Sun: <Sun className="w-8 h-8" />
+  Sun: <Sun className="w-8 h-8" />,
+  BookOpen: <BookOpen className="w-8 h-8" />
 };
 
 const Services: React.FC = () => {
@@ -31,7 +32,7 @@ const Services: React.FC = () => {
                 </div>
                 <h3 className="font-mystic text-xl mb-3 text-zinc-900 dark:text-white">{service.title}</h3>
                 <p className="text-zinc-500 dark:text-zinc-400 text-sm leading-relaxed mb-6">{service.description}</p>
-                <div className="text-orange-600 dark:text-orange-500 font-bold text-lg">${service.price}</div>
+                <div className="text-orange-600 dark:text-orange-500 font-bold text-lg">{service.price === 0 ? 'FREE' : `$${service.price}`}</div>
               </div>
             </div>
           ))}

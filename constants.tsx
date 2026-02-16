@@ -1,9 +1,16 @@
 
 import React from 'react';
-import { Sparkles, Moon, Sun, Heart, Briefcase, Activity, Landmark } from 'lucide-react';
+import { Sparkles, Moon, Sun, Heart, Briefcase, Activity, Landmark, BookOpen } from 'lucide-react';
 import { Service } from './types';
 
 export const SERVICES: Service[] = [
+  {
+    id: 'kundli',
+    title: 'Free Online Kundli',
+    description: 'Detailed Vedic birth charts calculated with high precision for self-discovery and timing.',
+    price: 0,
+    icon: 'BookOpen'
+  },
   {
     id: 'tarot',
     title: 'Tarot Reading',
