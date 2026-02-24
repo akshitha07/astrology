@@ -1,5 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
+
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Services from './components/Services';
@@ -13,6 +14,7 @@ import KundliPage from './components/Kundli/KundliPage';
 import HoroscopeAIModal from './components/HoroscopeAIModal';
 import HoroscopeSignDetail from './components/HoroscopeSignDetail';
 import ExploreSignModal from './components/ExploreSignModal';
+
 import { CATEGORIES, TESTIMONIALS } from './constants';
 import { ViewState, BookingDetails } from './types';
 
